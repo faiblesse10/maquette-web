@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    padding: 40px;
+    flex-wrap: wrap;
+    background-color: #f5f5f5;
+  }
+
+  .pricing-card {
+    background-color: #fff;
+    width: 300px;
+    max-width: 90%;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .pricing-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  }
+
+  .pricing-card .title {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+
+  .pricing-card .price {
+    font-size: 20px;
+    color: green;
+    margin-bottom: 15px;
+  }
+
+  .pricing-card .features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 15px 0;
+  }
+
+  .pricing-card .features li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+  }
+
+  .pricing-card .btn {
+    background: #007BFF;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+
+  .pricing-card .btn:hover {
+    background: #0056b3;
+  }
